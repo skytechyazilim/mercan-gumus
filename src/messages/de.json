@@ -1,0 +1,45 @@
+{
+  "brand": {
+    "name": "Mercan Silber",
+    "tagline": "Perlenlicht, Moderne Grazie"
+  },
+  "nav": {
+    "women": "Damen",
+    "men": "Herren",
+    "collections": "Kollektionen",
+    "personalized": "Personalisiert",
+    "search": "Suche",
+    "account": "Konto",
+    "cart": "Warenkorb"
+  },
+  "home": {
+    "heroTitle": "Perlenlicht",
+    "heroSubtitle": "Moderner Luxus aus Silber",
+    "ctaShop": "Kollektion Entdecken",
+    "featured": "Highlights",
+    "newSeason": "Neue Saison"
+  },
+  "common": {
+    "addToCart": "In den Warenkorb",
+    "outOfStock": "Ausverkauft",
+    "new": "Neu",
+    "sale": "Sale",
+    "price": "Preis",
+    "free": "Kostenlos",
+    "loading": "Laden..."
+  },
+  "footer": {
+    "rights": "Alle Rechte vorbehalten.",
+    "about": "Über Uns",
+    "contact": "Kontakt",
+    "shipping": "Versand & Lieferung",
+    "returns": "Rücksendung",
+    "privacy": "Datenschutzerklärung",
+    "kvkk": "Datenschutzhinweis",
+    "distanceSales": "Fernabsatzvertrag"
+  },
+  "meta": {
+    "title": "Mercan Silber — Schmuck aus 925er Sterlingsilber",
+    "description": "Moderner Luxus-Silberschmuck. Damen- und Herrenstücke sowie personalisierte Designs."
+  }
+}

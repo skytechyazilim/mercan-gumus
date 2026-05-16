@@ -1,0 +1,133 @@
+@import "tailwindcss";
+
+/* ============================================================
+   Mercan Gümüş — Tasarım Sistemi
+   Estetik: Modern lüks · holografik/sedefli pastel
+   Logo paletinden türetilmiştir.
+   ============================================================ */
+
+@theme {
+  /* Marka palet — holografik gradient */
+  --color-iris-pink: #f8c8dc;
+  --color-iris-blue: #c7e0f4;
+  --color-iris-lavender: #e1d5f2;
+  --color-iris-cream: #f4e1b8;
+  --color-iris-mint: #d4f1e8;
+
+  /* Gümüş tonları */
+  --color-silver-50: #fafafa;
+  --color-silver-100: #f0f0f2;
+  --color-silver-200: #e2e2e6;
+  --color-silver-300: #d9d9dd;
+  --color-silver-400: #b8b8bc;
+  --color-silver-500: #909094;
+
+  /* Metin & UI nötrleri */
+  --color-ink: #1a1a1a;
+  --color-ink-muted: #5a5a5e;
+  --color-paper: #fafafa;
+  --color-paper-warm: #fbf9f5;
+  --color-line: #e8e6e2;
+
+  /* Vurgu — pearl shimmer */
+  --color-accent: #b89dc4;
+  --color-accent-deep: #8a7398;
+
+  /* Tipografi */
+  --font-serif: "Bodoni Moda", "DM Serif Display", Georgia, serif;
+  --font-sans: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --font-italic: "Cormorant", "Cormorant Garamond", Georgia, serif;
+  --font-tabular: "Inter", system-ui, sans-serif;
+
+  /* Yarıçap */
+  --radius-xs: 2px;
+  --radius-sm: 4px;
+  --radius-md: 8px;
+  --radius-lg: 16px;
+  --radius-full: 9999px;
+
+  /* Animasyon */
+  --ease-out-soft: cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+/* ============================================================
+   Reset / temel tipografi
+   ============================================================ */
+
+@layer base {
+  html {
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    text-rendering: optimizeLegibility;
+  }
+
+  body {
+    background: var(--color-paper);
+    color: var(--color-ink);
+    font-family: var(--font-sans);
+    font-feature-settings: "ss01", "cv11";
+  }
+
+  h1, h2, h3, h4 {
+    font-family: var(--font-serif);
+    font-weight: 500;
+    letter-spacing: -0.02em;
+  }
+
+  .font-italic-serif {
+    font-family: var(--font-italic);
+    font-style: italic;
+  }
+
+  /* Tabular sayılar — fiyat görünümü için */
+  .tabular {
+    font-variant-numeric: tabular-nums;
+  }
+}
+
+/* ============================================================
+   Marka-özel dekoratif öğeler
+   ============================================================ */
+
+/* Holografik gradient zemin — hero & banner */
+.bg-iridescent {
+  background: linear-gradient(
+    135deg,
+    var(--color-iris-pink) 0%,
+    var(--color-iris-blue) 30%,
+    var(--color-iris-lavender) 60%,
+    var(--color-iris-cream) 100%
+  );
+  background-size: 200% 200%;
+  animation: shimmer 14s ease infinite;
+}
+
+.bg-iridescent-soft {
+  background: linear-gradient(
+    135deg,
+    color-mix(in oklab, var(--color-iris-pink) 35%, white) 0%,
+    color-mix(in oklab, var(--color-iris-blue) 35%, white) 50%,
+    color-mix(in oklab, var(--color-iris-lavender) 35%, white) 100%
+  );
+}
+
+/* Gümüş küre / inci motifi — radial gradient */
+.bg-pearl {
+  background: radial-gradient(
+    circle at 30% 30%,
+    #ffffff 0%,
+    var(--color-silver-200) 40%,
+    var(--color-silver-400) 100%
+  );
+}
+
+@keyframes shimmer {
+  0%, 100% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+}
+
+/* Selection */
+::selection {
+  background: color-mix(in oklab, var(--color-accent) 30%, white);
+  color: var(--color-ink);
+}

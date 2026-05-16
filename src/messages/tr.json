@@ -1,0 +1,45 @@
+{
+  "brand": {
+    "name": "Mercan Gümüş",
+    "tagline": "Sedeflerin İzinde, Zarafetin Anlamında"
+  },
+  "nav": {
+    "women": "Kadın",
+    "men": "Erkek",
+    "collections": "Koleksiyonlar",
+    "personalized": "Kişiselleştirme",
+    "search": "Ara",
+    "account": "Hesabım",
+    "cart": "Sepet"
+  },
+  "home": {
+    "heroTitle": "Sedeflerin İzinde",
+    "heroSubtitle": "Modern lüks gümüş takı koleksiyonu",
+    "ctaShop": "Koleksiyonu Keşfet",
+    "featured": "Öne Çıkanlar",
+    "newSeason": "Yeni Sezon"
+  },
+  "common": {
+    "addToCart": "Sepete Ekle",
+    "outOfStock": "Stokta Yok",
+    "new": "Yeni",
+    "sale": "İndirim",
+    "price": "Fiyat",
+    "free": "Ücretsiz",
+    "loading": "Yükleniyor..."
+  },
+  "footer": {
+    "rights": "Tüm hakları saklıdır.",
+    "about": "Hakkımızda",
+    "contact": "İletişim",
+    "shipping": "Kargo & Teslimat",
+    "returns": "İade ve Cayma Hakkı",
+    "privacy": "Gizlilik Politikası",
+    "kvkk": "KVKK Aydınlatma Metni",
+    "distanceSales": "Mesafeli Satış Sözleşmesi"
+  },
+  "meta": {
+    "title": "Mercan Gümüş — 925 Ayar Gümüş Takı",
+    "description": "Modern lüks gümüş takı koleksiyonu. Kadın, erkek, çocuk takıları ve kişiselleştirilebilir tasarımlar."
+  }
+}

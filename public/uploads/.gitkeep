@@ -1,0 +1,2 @@
+# Local geliştirme için yüklenen ürün görselleri.
+# Production'da Vercel Blob'a yazılır (BLOB_READ_WRITE_TOKEN tanımlıysa).

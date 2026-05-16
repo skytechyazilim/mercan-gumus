@@ -1,0 +1,36 @@
+node_modules/
+.next/
+out/
+build/
+dist/
+
+# env
+.env
+.env.local
+.env*.local
+
+# logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.pnpm-debug.log*
+
+# misc
+.DS_Store
+*.pem
+.vscode/
+.idea/
+
+# typescript
+*.tsbuildinfo
+next-env.d.ts
+
+# prisma
+prisma/migrations/dev/
+
+# Local upload artifacts
+/public/uploads/*
+!/public/uploads/.gitkeep
+
+# Note: /.data/ JSON files are committed as seed data for Vercel deploys.
+# Production should switch to Neon Postgres via Prisma instead.

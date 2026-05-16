@@ -1,0 +1,46 @@
+[
+  {
+    "id": "cust-seed-001",
+    "email": "ayse.demir@example.com",
+    "passwordHash": "46de0dfd7e5bfa54596ec1325082a2fedae9c4905a3bd3f3fc36882aa2b70351",
+    "passwordSalt": "8a76b9708dda4888fa11dfc994409559",
+    "name": "Ayşe Demir",
+    "phone": "+90 532 111 22 33",
+    "addresses": [
+      {
+        "id": "addr-1",
+        "label": "Ev",
+        "fullName": "Ayşe Demir",
+        "phone": "+90 532 111 22 33",
+        "address": "Karşıyaka, Çiçek Sokak No:12 D:4",
+        "city": "İzmir",
+        "district": "Karşıyaka",
+        "postcode": "35530",
+        "isDefault": true
+      }
+    ],
+    "createdAt": "2026-05-15T20:13:47.907Z"
+  },
+  {
+    "id": "cust-mp7e7497-l2dz",
+    "email": "ulasozgurfirat@gmail.com",
+    "passwordHash": "70e396d3dc80805fcae23d86e2a9f4899510c6e2207b091734fd17019d178a01",
+    "passwordSalt": "0c4acb1226a59797dd31dc08b17e43f5",
+    "name": "ulaş özgür fırat",
+    "phone": "05012743535",
+    "addresses": [
+      {
+        "id": "addr-mp7edcgj-0rz",
+        "label": "ev",
+        "fullName": "ulaş özgür fırat",
+        "phone": "05012743535",
+        "address": "barış mh 4686 sokak no 4 D 3",
+        "city": "izmir",
+        "district": "karabağlar",
+        "postcode": "35400",
+        "isDefault": true
+      }
+    ],
+    "createdAt": "2026-05-15T20:51:18.475Z"
+  }
+]

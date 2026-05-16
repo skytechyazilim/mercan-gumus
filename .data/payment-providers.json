@@ -1,0 +1,93 @@
+[
+  {
+    "key": "vakifbank",
+    "displayName": "Vakıfbank",
+    "enabled": true,
+    "testMode": true,
+    "binPrefixes": [
+      "402275",
+      "402276",
+      "454360",
+      "418342",
+      "488533"
+    ],
+    "commissionPct": 1.75
+  },
+  {
+    "key": "teb",
+    "displayName": "TEB",
+    "enabled": true,
+    "testMode": true,
+    "binPrefixes": [
+      "454359",
+      "486064",
+      "486065",
+      "552096"
+    ],
+    "commissionPct": 1.75
+  },
+  {
+    "key": "finansbank",
+    "displayName": "QNB Finansbank",
+    "enabled": true,
+    "testMode": true,
+    "binPrefixes": [
+      "454671",
+      "458790",
+      "464221",
+      "464222",
+      "527571"
+    ],
+    "commissionPct": 1.75
+  },
+  {
+    "key": "akbank",
+    "displayName": "Akbank",
+    "enabled": true,
+    "testMode": true,
+    "binPrefixes": [
+      "435508",
+      "404308",
+      "557959",
+      "557960",
+      "419053"
+    ],
+    "commissionPct": 1.75
+  },
+  {
+    "key": "garanti",
+    "displayName": "Garanti BBVA",
+    "enabled": true,
+    "testMode": true,
+    "binPrefixes": [
+      "428170",
+      "428171",
+      "454360",
+      "405055",
+      "535118"
+    ],
+    "commissionPct": 1.65
+  },
+  {
+    "key": "isbankasi",
+    "displayName": "İş Bankası",
+    "enabled": true,
+    "testMode": true,
+    "binPrefixes": [
+      "454379",
+      "454671",
+      "455116",
+      "406281",
+      "528208"
+    ],
+    "commissionPct": 1.6
+  },
+  {
+    "key": "mock",
+    "displayName": "Mock (Geliştirme)",
+    "enabled": false,
+    "testMode": true,
+    "binPrefixes": [],
+    "commissionPct": 1.75
+  }
+]

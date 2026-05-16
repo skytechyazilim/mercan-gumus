@@ -1,0 +1,45 @@
+{
+  "brand": {
+    "name": "Mercan Silver",
+    "tagline": "Pearl Light, Modern Grace"
+  },
+  "nav": {
+    "women": "Women",
+    "men": "Men",
+    "collections": "Collections",
+    "personalized": "Personalized",
+    "search": "Search",
+    "account": "Account",
+    "cart": "Cart"
+  },
+  "home": {
+    "heroTitle": "Pearl Light",
+    "heroSubtitle": "Modern luxury silver jewelry",
+    "ctaShop": "Explore Collection",
+    "featured": "Featured",
+    "newSeason": "New Season"
+  },
+  "common": {
+    "addToCart": "Add to Cart",
+    "outOfStock": "Out of Stock",
+    "new": "New",
+    "sale": "Sale",
+    "price": "Price",
+    "free": "Free",
+    "loading": "Loading..."
+  },
+  "footer": {
+    "rights": "All rights reserved.",
+    "about": "About",
+    "contact": "Contact",
+    "shipping": "Shipping & Delivery",
+    "returns": "Returns & Refunds",
+    "privacy": "Privacy Policy",
+    "kvkk": "Data Protection Notice",
+    "distanceSales": "Distance Sales Agreement"
+  },
+  "meta": {
+    "title": "Mercan Silver — 925 Sterling Silver Jewelry",
+    "description": "Modern luxury silver jewelry. Women's, men's, kids' pieces and personalized designs."
+  }
+}

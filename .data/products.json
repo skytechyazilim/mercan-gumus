@@ -1,0 +1,26 @@
+[
+  {
+    "id": "adm-test-001",
+    "slug": "atolye-ozel-pirlanta-yuzuk",
+    "title": {
+      "tr": "Atölye Özel — Pırlanta Tek Taş",
+      "en": "Atelier Special — Solitaire Diamond"
+    },
+    "description": {
+      "tr": "İzmir atölyemizde el işçiliğiyle üretilmiş, 925 ayar gümüş üzerine zirkon taş.",
+      "en": "Handcrafted in our İzmir atelier, 925 sterling silver with zircon."
+    },
+    "category": "yuzuk",
+    "basePrice": 4250,
+    "compareAtPrice": 5100,
+    "imageUrl": "https://images.unsplash.com/photo-1602173574767-37ac01994b2a?w=800&q=80",
+    "karat": "925",
+    "stoneType": "Zirkon",
+    "stock": 8,
+    "isActive": true,
+    "isFeatured": true,
+    "isNew": true,
+    "createdAt": "2026-05-15T17:00:00.000Z",
+    "updatedAt": "2026-05-15T17:00:00.000Z"
+  }
+]

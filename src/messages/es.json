@@ -1,0 +1,45 @@
+{
+  "brand": {
+    "name": "Mercan Plata",
+    "tagline": "Luz de Perla, Gracia Moderna"
+  },
+  "nav": {
+    "women": "Mujer",
+    "men": "Hombre",
+    "collections": "Colecciones",
+    "personalized": "Personalizado",
+    "search": "Buscar",
+    "account": "Cuenta",
+    "cart": "Carrito"
+  },
+  "home": {
+    "heroTitle": "Luz de Perla",
+    "heroSubtitle": "Joyería de plata de lujo moderno",
+    "ctaShop": "Explorar Colección",
+    "featured": "Destacados",
+    "newSeason": "Nueva Temporada"
+  },
+  "common": {
+    "addToCart": "Añadir al Carrito",
+    "outOfStock": "Agotado",
+    "new": "Nuevo",
+    "sale": "Oferta",
+    "price": "Precio",
+    "free": "Gratis",
+    "loading": "Cargando..."
+  },
+  "footer": {
+    "rights": "Todos los derechos reservados.",
+    "about": "Nosotros",
+    "contact": "Contacto",
+    "shipping": "Envío y Entrega",
+    "returns": "Devoluciones",
+    "privacy": "Política de Privacidad",
+    "kvkk": "Aviso de Protección de Datos",
+    "distanceSales": "Contrato de Venta a Distancia"
+  },
+  "meta": {
+    "title": "Mercan Plata — Joyería de Plata 925",
+    "description": "Joyería de plata de lujo moderno. Piezas para mujer, hombre y diseños personalizados."
+  }
+}
