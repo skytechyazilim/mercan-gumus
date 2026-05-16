@@ -6,6 +6,30 @@
 
 ---
 
+## Vercel Demo Deploy
+
+1. Bu repo'yu GitHub'a push et.
+2. Vercel dashboard → **Add New… → Project** → GitHub repo'yu import et. Next.js otomatik tespit edilir.
+3. **Storage** sekmesinden bir **Blob Store** oluştur, `BLOB_READ_WRITE_TOKEN`'ı kopyala.
+4. Aşağıdaki env vars'ı **Project Settings → Environment Variables**'a ekle:
+
+   | Var | Değer |
+   |---|---|
+   | `ADMIN_PASSWORD` | `mercan2026` (demo) |
+   | `ADMIN_SECRET` | 32+ karakter rastgele string |
+   | `NEXT_PUBLIC_SITE_URL` | Vercel preview URL'i (örn. `https://mercan-gumus.vercel.app`) |
+   | `NEXT_PUBLIC_BRAND_NAME` | `Mercan Gümüş` |
+   | `NEXT_PUBLIC_WHATSAPP_NUMBER` | `905555555555` (placeholder) |
+   | `BLOB_READ_WRITE_TOKEN` | 3. adımdan kopyaladığın token |
+
+5. **Deploy**'a bas. ~1 dk sonra preview URL hazır.
+
+**Demo sınırları:** Admin değişiklikleri Lambda yaşam süresince kalır, cold start'ta seed'e döner. Ödemeler mock (gerçek tahsilat yok). E-fatura ve kupon sistemi demo dışında.
+
+Production'a geçiş için: Neon Postgres provisioning + Prisma migration + gerçek banka SDK'ları gerekir.
+
+---
+
 ## Hızlı Başlangıç
 
 ```bash
